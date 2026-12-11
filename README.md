@@ -37,7 +37,7 @@ jobs:
 
       - run: npx flow install --ci
 
-      - uses: adonisjs-plus/flow-review-action@v0.6.2
+      - uses: adonisjs-plus/flow-review-action@v0.7.0
         with:
           payload: ${{ inputs.payload }}
         env:
